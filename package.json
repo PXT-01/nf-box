@@ -1,0 +1,37 @@
+{
+  "name": "signal-portal",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "worker": "tsx scripts/worker.ts",
+    "migrate": "tsx scripts/migrate.ts",
+    "admin:set": "tsx scripts/set-admin.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@next/env": "16.5.3",
+    "imapflow": "2.15.1",
+    "jose": "6.3.1",
+    "next": "16.5.3",
+    "pg": "8.23.1",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "tsx": "4.23.16"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.1",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "^24",
+    "@types/pg": "^8",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
+  }
+}
